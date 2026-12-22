@@ -1,0 +1,379 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 46;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		10E2BF040D248D45F2777858 /* Terrain.swift in Sources */ = {isa = PBXBuildFile; fileRef = C89C400E0647F0AE2DFF0B5F /* Terrain.swift */; };
+		12A72709CD34376A2B790F2C /* NativeEngine.swift in Sources */ = {isa = PBXBuildFile; fileRef = CA2E03C5F28A45E766C576C0 /* NativeEngine.swift */; };
+		1421701E0C8B39BC48033203 /* Mesher.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5005750BBC60FED8898FFC2 /* Mesher.swift */; };
+		15E61714C16CE28600DE4D4D /* Noise.swift in Sources */ = {isa = PBXBuildFile; fileRef = CCD786509AF23509EBA9A605 /* Noise.swift */; };
+		1852C1761C7996E76E520670 /* GameSchemeHandler.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2FD49D919101DE167873A5B7 /* GameSchemeHandler.swift */; };
+		3BD3A1785954EA0A0E67B1E5 /* Blocks.swift in Sources */ = {isa = PBXBuildFile; fileRef = B0FE8EDA9D5D036902479576 /* Blocks.swift */; };
+		3C2AAD313ECC117F6E8F668E /* KeyValueStore.swift in Sources */ = {isa = PBXBuildFile; fileRef = BF573A346A877A0522168838 /* KeyValueStore.swift */; };
+		6F3C19D1F07B774C7DBCE540 /* Generator.swift in Sources */ = {isa = PBXBuildFile; fileRef = 2F8891FD49E0296BF8B908B8 /* Generator.swift */; };
+		97FA245BD3B4436C8A86EC18 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 7971A9F51D74DCCC4951E3A9 /* Assets.xcassets */; };
+		ACD6FF0AB0BC455128148AA3 /* Router.swift in Sources */ = {isa = PBXBuildFile; fileRef = 7FB072DF7834FC277A8C909C /* Router.swift */; };
+		B8052F710E57EE3F0D3BDD7D /* GameViewController.swift in Sources */ = {isa = PBXBuildFile; fileRef = CAD449F6ADAF004F50F0D330 /* GameViewController.swift */; };
+		C350BBA9AB47CB94B9718187 /* Web in Resources */ = {isa = PBXBuildFile; fileRef = 919D255FC4BE3193A59705A2 /* Web */; };
+		DD940391547CAC6FF3F25035 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = 9C931A11E7FA89FE9887F469 /* AppDelegate.swift */; };
+		E2AD1161B4DBB76516C736E4 /* Structures.swift in Sources */ = {isa = PBXBuildFile; fileRef = D5A611350C8E5873197144C8 /* Structures.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+		2F8891FD49E0296BF8B908B8 /* Generator.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Generator.swift; sourceTree = "<group>"; };
+		2FD49D919101DE167873A5B7 /* GameSchemeHandler.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameSchemeHandler.swift; sourceTree = "<group>"; };
+		7971A9F51D74DCCC4951E3A9 /* Assets.xcassets */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		7FB072DF7834FC277A8C909C /* Router.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Router.swift; sourceTree = "<group>"; };
+		919D255FC4BE3193A59705A2 /* Web */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = folder; path = Web; sourceTree = "<group>"; };
+		93828AE9B74466CD77D18AA1 /* Info.plist */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		9C931A11E7FA89FE9887F469 /* AppDelegate.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+		AC1325D185BC3770118E6F44 /* MellorCraft.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = MellorCraft.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B0FE8EDA9D5D036902479576 /* Blocks.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Blocks.swift; sourceTree = "<group>"; };
+		BF573A346A877A0522168838 /* KeyValueStore.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = KeyValueStore.swift; sourceTree = "<group>"; };
+		C43278A0936B70953D66BD29 /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+		C89C400E0647F0AE2DFF0B5F /* Terrain.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Terrain.swift; sourceTree = "<group>"; };
+		CA2E03C5F28A45E766C576C0 /* NativeEngine.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = NativeEngine.swift; sourceTree = "<group>"; };
+		CAD449F6ADAF004F50F0D330 /* GameViewController.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = GameViewController.swift; sourceTree = "<group>"; };
+		CCD786509AF23509EBA9A605 /* Noise.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Noise.swift; sourceTree = "<group>"; };
+		D5005750BBC60FED8898FFC2 /* Mesher.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Mesher.swift; sourceTree = "<group>"; };
+		D5A611350C8E5873197144C8 /* Structures.swift */ = {isa = PBXFileReference; includeInIndex = 1; lastKnownFileType = sourcecode.swift; path = Structures.swift; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		700E1FF595F07DB3A4196AB7 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		0CD565EE6EFEB40CCA071D12 /* App */ = {
+			isa = PBXGroup;
+			children = (
+				9C931A11E7FA89FE9887F469 /* AppDelegate.swift */,
+				2FD49D919101DE167873A5B7 /* GameSchemeHandler.swift */,
+				CAD449F6ADAF004F50F0D330 /* GameViewController.swift */,
+			);
+			name = App;
+			path = App;
+			sourceTree = "<group>";
+		};
+		59CF946CB0C25576621CD812 /* MellorCraft */ = {
+			isa = PBXGroup;
+			children = (
+				0CD565EE6EFEB40CCA071D12 /* App */,
+				DCC69CE1D57DCF3D6A6E6BB8 /* Engine */,
+				7971A9F51D74DCCC4951E3A9 /* Assets.xcassets */,
+				919D255FC4BE3193A59705A2 /* Web */,
+				93828AE9B74466CD77D18AA1 /* Info.plist */,
+			);
+			name = MellorCraft;
+			path = MellorCraft;
+			sourceTree = "<group>";
+		};
+		66BA9E79BDD469BB8A9BBC45 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AC1325D185BC3770118E6F44 /* MellorCraft.app */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		764CD2BBB912DDFA407D5D63 = {
+			isa = PBXGroup;
+			children = (
+				66BA9E79BDD469BB8A9BBC45 /* Products */,
+				59CF946CB0C25576621CD812 /* MellorCraft */,
+			);
+			sourceTree = "<group>";
+		};
+		DCC69CE1D57DCF3D6A6E6BB8 /* Engine */ = {
+			isa = PBXGroup;
+			children = (
+				B0FE8EDA9D5D036902479576 /* Blocks.swift */,
+				2F8891FD49E0296BF8B908B8 /* Generator.swift */,
+				BF573A346A877A0522168838 /* KeyValueStore.swift */,
+				D5005750BBC60FED8898FFC2 /* Mesher.swift */,
+				CA2E03C5F28A45E766C576C0 /* NativeEngine.swift */,
+				CCD786509AF23509EBA9A605 /* Noise.swift */,
+				7FB072DF7834FC277A8C909C /* Router.swift */,
+				D5A611350C8E5873197144C8 /* Structures.swift */,
+				C89C400E0647F0AE2DFF0B5F /* Terrain.swift */,
+			);
+			name = Engine;
+			path = Engine;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		F75E693E6C917178D6F71C75 /* MellorCraft */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 7C89CEDE6B3397C138AB4D75 /* Build configuration list for PBXNativeTarget "MellorCraft" */;
+			buildPhases = (
+				D48C7E78E110FB4311C39D93 /* Sources */,
+				700E1FF595F07DB3A4196AB7 /* Frameworks */,
+				D0241CF89C63B6B6EFDBDA05 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = MellorCraft;
+			productName = MellorCraft;
+			productReference = AC1325D185BC3770118E6F44 /* MellorCraft.app */;
+			productType = "com.apple.product-type.application";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		6558E4FAED3A1086E377B87E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = C17A3373D7D940E0D067223D /* Build configuration list for PBXProject "MellorCraft" */;
+			compatibilityVersion = "Xcode 3.2";
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = 764CD2BBB912DDFA407D5D63;
+			minimizedProjectReferenceProxies = 0;
+			preferredProjectObjectVersion = 100;
+			productRefGroup = 66BA9E79BDD469BB8A9BBC45 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				F75E693E6C917178D6F71C75 /* MellorCraft */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		D0241CF89C63B6B6EFDBDA05 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				97FA245BD3B4436C8A86EC18 /* Assets.xcassets in Resources */,
+				C350BBA9AB47CB94B9718187 /* Web in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		D48C7E78E110FB4311C39D93 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				DD940391547CAC6FF3F25035 /* AppDelegate.swift in Sources */,
+				1852C1761C7996E76E520670 /* GameSchemeHandler.swift in Sources */,
+				B8052F710E57EE3F0D3BDD7D /* GameViewController.swift in Sources */,
+				3BD3A1785954EA0A0E67B1E5 /* Blocks.swift in Sources */,
+				6F3C19D1F07B774C7DBCE540 /* Generator.swift in Sources */,
+				3C2AAD313ECC117F6E8F668E /* KeyValueStore.swift in Sources */,
+				1421701E0C8B39BC48033203 /* Mesher.swift in Sources */,
+				12A72709CD34376A2B790F2C /* NativeEngine.swift in Sources */,
+				15E61714C16CE28600DE4D4D /* Noise.swift in Sources */,
+				ACD6FF0AB0BC455128148AA3 /* Router.swift in Sources */,
+				E2AD1161B4DBB76516C736E4 /* Structures.swift in Sources */,
+				10E2BF040D248D45F2777858 /* Terrain.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+		03860B9C2C9F019E59F836A2 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"DEBUG=1",
+					"$(inherited)",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+		4D2351548DECA7B0170B6E5A /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MellorCraft/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.8.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mellorcraft.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		D1D8388BE82E28CCF633CD3B /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 1;
+				ENABLE_BITCODE = NO;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = MellorCraft/Info.plist;
+				IPHONEOS_DEPLOYMENT_TARGET = 15.0;
+				LD_RUNPATH_SEARCH_PATHS = "$(inherited) @executable_path/Frameworks";
+				MARKETING_VERSION = 1.8.5;
+				PRODUCT_BUNDLE_IDENTIFIER = com.mellorcraft.game;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		DA8F1DC4AEEAD04AFE78ECF0 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		7C89CEDE6B3397C138AB4D75 /* Build configuration list for PBXNativeTarget "MellorCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				4D2351548DECA7B0170B6E5A /* Release */,
+				D1D8388BE82E28CCF633CD3B /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		C17A3373D7D940E0D067223D /* Build configuration list for PBXProject "MellorCraft" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				03860B9C2C9F019E59F836A2 /* Debug */,
+				DA8F1DC4AEEAD04AFE78ECF0 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+	};
+	rootObject = 6558E4FAED3A1086E377B87E /* Project object */;
+}

@@ -1,0 +1,9 @@
+.DS_Store
+build/
+.build-dev/
+out/
+Payload/
+xcuserdata/
+*.ipa
+*.p12
+*.mobileprovision
