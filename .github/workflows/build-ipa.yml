@@ -30,6 +30,9 @@ jobs:
           mkdir -p out Payload
           cp -R "$app" Payload/
           zip -qry out/MellorCraft-unsigned.ipa Payload
+          unzip -l out/MellorCraft-unsigned.ipa
+          lipo -archs "$app/MellorCraft"
+          plutil -p "$app/Info.plist"
 
       - uses: actions/upload-artifact@v4
         with:
@@ -58,13 +61,3 @@ jobs:
           name: MellorCraft-signed
           path: out/MellorCraft-signed.ipa
           if-no-files-found: error
-
-  # Separate from the build so that a difference here never blocks the IPA.
-  engine-check:
-    runs-on: macos-latest
-    timeout-minutes: 15
-    steps:
-      - uses: actions/checkout@v4
-      - run: |
-          swiftc -O -wmo MellorCraft/Engine/*.swift Tools/EngineCheck/main.swift -o "$RUNNER_TEMP/engine-check"
-          "$RUNNER_TEMP/engine-check" Tools/EngineCheck/reference.json

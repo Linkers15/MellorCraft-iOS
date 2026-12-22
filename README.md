@@ -52,4 +52,4 @@ changes world generation or block shapes, update `MellorCraft/Engine` too.
 ## Development
 
 - `Tools/dev-server.sh` runs the game in a desktop browser on the Swift engine (add `?js` to the address for the original engine).
-- `Tools/EngineCheck` compares generated chunks with 198 recorded from the original JavaScript. The workflow runs it as a separate job.
+- `Tools/EngineCheck` compares generated chunks with 198 recorded from the original JavaScript. The **Engine check** workflow runs it.

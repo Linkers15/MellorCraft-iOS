@@ -1,0 +1,20 @@
+name: Engine check
+
+# Compares generated terrain with the web version. Kept apart from Build IPA so it never affects it.
+on:
+  push:
+    paths: ['MellorCraft/Engine/**', 'Tools/EngineCheck/**', '.github/workflows/engine-check.yml']
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  engine-check:
+    runs-on: macos-15-intel
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - run: |
+          swiftc -O -wmo MellorCraft/Engine/*.swift Tools/EngineCheck/main.swift -o "$RUNNER_TEMP/engine-check"
+          "$RUNNER_TEMP/engine-check" Tools/EngineCheck/reference.json
