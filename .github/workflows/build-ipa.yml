@@ -9,7 +9,8 @@ permissions:
 
 jobs:
   ipa:
-    runs-on: macos-latest
+    # Intel pool: the Apple silicon runners were out of capacity. The IPA is arm64 either way.
+    runs-on: macos-15-intel
     timeout-minutes: 30
     steps:
       - uses: actions/checkout@v4
